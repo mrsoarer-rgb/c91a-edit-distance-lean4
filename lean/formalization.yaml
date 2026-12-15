@@ -1,0 +1,165 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# SPDX-License-Identifier: Apache-2.0
+version: v0.4
+project:
+  name: Exact Subsegment Congruence, Conservation, Pending-Run Dominance, and Rational Exponent Core for Binary Edit Distance (C_91a)
+  description: 'Standalone zero-Mathlib Lean 4.35.0 formalization of the combinatorial, algebraic, Walsh-parity, geometric-majorant, and exact rational exponent core underlying the binary edit-distance lower bound C_91a > 2729/10000 = 0.2729. Proves prefix-freeness and universal subsegment congruence of (cost, lex(op_tuple)) without gap_count, the exact conservation identity #D = #I on equal-length pairs, even-Walsh bit-complement invariance and isolated-bit orthogonality, completed-score transition identities and pending-run dominance, cleared geometric majorant telescoping, odd-denominator atanh tail domination, strict exponent positivity 2*log(x) + a*log(t) > 0 at a = 2729/10000, and exact arithmetic capacity guarantees. Paired with exact zero-float integer transfer-matrix verification (43,071,030 states) in Zenodo doi:10.5281/zenodo.25249430.'
+  authors:
+  - Reid Ryo Kawane
+  responsible_maintainers:
+  - Reid Ryo Kawane
+  license: Apache-2.0
+  orcid: 0009-0001-5616-7112
+  github: mrsoarer-rgb
+classification:
+  arxiv:
+  - math.CO
+  - math.PR
+  - cs.DS
+  - cs.LO
+  msc2020:
+  - 68R15
+  - 05A16
+  - 60C05
+  - 03B35
+  - 68V15
+sources:
+- title: Lower Bound C_91a > 2729/10000 = 0.2729 for Average Edit Distance of Random Binary Strings via Pending-Dominated Automaton and Exact Integer Majorant Certification
+  authors:
+  - Reid Ryo Kawane
+  id: https://doi.org/10.5281/zenodo.25249430
+  type: original-proof
+  relationship: other
+  author_endorsement: participated
+  note: Original standalone zero-Mathlib Lean 4.35.0 formalization and Zenodo preprint (unrefereed); all 14 structural, conservation, dominance, majorant, and exact rational exponent theorems are Lean-checked here, while the 43,071,030-state exact integer transfer-matrix certification is verified in the companion Zenodo archive.
+- title: 'Optimization Constants in Mathematics: C_91a (Average edit distance of random binary strings)'
+  authors:
+  - Terence Tao
+  id: https://github.com/teorth/optimizationproblems/blob/main/constants/91a.md
+  type: other
+  relationship: background
+  author_endorsement: not-contacted
+status:
+  scope: '14 standalone zero-Mathlib Lean 4.35.0 target theorems (zero external imports, zero sorry, zero native_decide, standard axioms only) formalizing the alignment congruence, #D = #I conservation, even-Walsh symmetry, pending-run dominance, geometric majorant telescoping, and exact rational exponent/capacity inequalities for C_91a > 2729/10000. The 43,071,030-state exact integer Perron-Frobenius matrix verification is archived separately at Zenodo 10.5281/zenodo.25249430.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - Classical.choice
+  - Quot.sound
+  - propext
+  main_results:
+  - declaration: C91aBoundsCore.eq_of_prefix_same_xy
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.lexLt_append_right
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.lexLt_subsegment_replace
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.xLen_add_ins_eq_yLen_add_del
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.countDel_eq_countIns_of_same_len
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.spinProd_map_not_even
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.even_walsh_complement_invariant
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.isolated_bit_zero_sum
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.completed_score_transition_identities
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.pending_dominance_exact
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.geomCleared_telescoping
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.atanh_tail_denom_domination
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.certified_exponent_strictly_positive
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+  - declaration: C91aBoundsCore.arithmetic_capacity_and_margin_exact
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: manual
+    prompting_notes: Reid Ryo Kawane directed problem selection, verification architecture, adversarial mutation tests, and final audit of the formalization and companion archive.
+  - method: agent
+    models:
+    - Gemini (Antigravity)
+    framework: Antigravity
+    tool_setup: Zero-Mathlib Lean 4.35.0, lake comparator --paranoid (lean4lean, nanoda, con-leche, con-ron), and standalone exact-integer verifiers.
+  notes: AI-assisted research and formalization under human direction and audit; all 14 Lean 4.35.0 target theorems use zero external imports, zero sorry, zero native_decide, and standard axioms only.
+review:
+  status: self-assessed
+  notes: Not externally peer reviewed. Mechanically verified locally via Lean 4.35.0 and lake comparator --paranoid across all 6 kernels (Lean default, Lean paranoid, lean4lean, nanoda, con-leche, con-ron), paired with cross-architecture exact-integer matrix certification archived at Zenodo doi:10.5281/zenodo.25249430.

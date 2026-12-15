@@ -1,0 +1,26 @@
+{
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
+  "theorem_names": [
+    "C91aBoundsCore.eq_of_prefix_same_xy",
+    "C91aBoundsCore.lexLt_append_right",
+    "C91aBoundsCore.lexLt_subsegment_replace",
+    "C91aBoundsCore.xLen_add_ins_eq_yLen_add_del",
+    "C91aBoundsCore.countDel_eq_countIns_of_same_len",
+    "C91aBoundsCore.spinProd_map_not_even",
+    "C91aBoundsCore.even_walsh_complement_invariant",
+    "C91aBoundsCore.isolated_bit_zero_sum",
+    "C91aBoundsCore.completed_score_transition_identities",
+    "C91aBoundsCore.pending_dominance_exact",
+    "C91aBoundsCore.geomCleared_telescoping",
+    "C91aBoundsCore.atanh_tail_denom_domination",
+    "C91aBoundsCore.certified_exponent_strictly_positive",
+    "C91aBoundsCore.arithmetic_capacity_and_margin_exact"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
